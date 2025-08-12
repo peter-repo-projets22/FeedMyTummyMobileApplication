@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705514647834",
+    "project_id": "bottomnavigationapp-fcb7c",
+    "storage_bucket": "bottomnavigationapp-fcb7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705514647834:android:80d3ae1677107a30297ca3",
+        "android_client_info": {
+          "package_name": "com.example.bottomnavigationapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQDwxnTmrf2zvNgX-ukwS8Exz6zOOEB7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
